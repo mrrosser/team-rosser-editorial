@@ -1,8 +1,8 @@
-# Team Ross editorial
+# Team Rosser Editorial
 
 An author-first editorial practice for art, community and creative technology stories from Rosser Gallery and RT Solutions. Use the guide to move from evidence to a clear, accessible draft; the human author retains the final say.
 
-Inspired by Blake Bertuccelli-Booth and the 11:11 Philosopher's Group's [open-source blogging skill](https://github.com/1111philo/blog-skill). Team Ross editorial is independently written, not a fork or an import of that repository.
+Inspired by Blake Bertuccelli-Booth and the 11:11 Philosopher's Group's [open-source blogging skill](https://github.com/1111philo/blog-skill). Team Rosser Editorial is independently written, not a fork or an import of that repository.
 
 ## Use
 

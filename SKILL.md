@@ -1,9 +1,9 @@
 ---
-name: team-ross-editorial
+name: team-rosser-editorial
 description: Draft, edit, fact-check and package author-led studio notes, community stories, creative technology articles and retrospectives. Use for public editorial drafts, not automatic publishing or private client work.
 ---
 
-# Team Ross editorial practice
+# Team Rosser Editorial practice
 
 The artist or project owner supplies the perspective. AI organizes, questions, verifies and edits. The work, not the technology, is the main character. This guide is not permission to access or publish anything.
 
